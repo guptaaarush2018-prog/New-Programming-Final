@@ -1,7 +1,7 @@
 package frc.robot.subsystems.drive;
 
 public class DriveConstants {
-    
+
     public static final double maxSpeed = 0;
 
     public static final int FrontLeftID = 1;

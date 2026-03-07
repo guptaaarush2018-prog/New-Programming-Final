@@ -31,4 +31,8 @@ public class Intake extends SubsystemBase {
     public void setDeployed(boolean state) {
         intakeSolenoid.set(state);
     }
+
+    public boolean isDeployed() {
+        return intakeSolenoid.get();
+    }
 }

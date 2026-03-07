@@ -24,7 +24,6 @@ public class DrivetrainIOReal implements DrivetrainIO{
         frontRight.configure(frontRightConfig, ResetMode.kResetSafeParameters, PersistMode.kNoPersistParameters);
 
         SparkMaxConfig frontLeftConfig = new SparkMaxConfig();
-        frontLeftConfig.inverted(true);
         frontLeft.configure(frontLeftConfig, ResetMode.kResetSafeParameters, PersistMode.kNoPersistParameters);
 
         SparkMaxConfig backLeftConfig = new SparkMaxConfig();

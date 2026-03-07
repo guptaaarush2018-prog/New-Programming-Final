@@ -53,7 +53,7 @@ public class RobotContainer {
 
     controller.x().whileTrue(new RunIntake(intake, 1.0));
     controller.leftBumper().whileTrue(new RunIntake(intake, -1.0));
-    controller.b().toggleOnTrue(new SetIntakeState(intake, true));
+    controller.b().onTrue(new SetIntakeState(intake, () -> !intake.isDeployed()));
 
     controller.rightTrigger(0.5).whileTrue(new RunFeed(shooter, 1.0));
     controller.y().toggleOnTrue(new RunLaunch(shooter, 1.0));
