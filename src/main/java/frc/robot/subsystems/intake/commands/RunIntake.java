@@ -16,7 +16,7 @@ public class RunIntake extends Command {
 
     @Override
     public void initialize() {
-        intake.run(speed);
+        intake.run((speed) * 0.5 );
     }
 
     @Override
