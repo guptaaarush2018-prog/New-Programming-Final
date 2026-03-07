@@ -9,7 +9,6 @@ public class HoodState extends Command {
 
     public HoodState(Shooter shooter) {
         this.shooter = shooter;
-        addRequirements(shooter);
     }
 
     @Override

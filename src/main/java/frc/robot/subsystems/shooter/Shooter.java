@@ -30,7 +30,7 @@ public class Shooter extends SubsystemBase {
     }
 
     public void runFeeder(double speed) {
-        feeder.set(ControlMode.PercentOutput, speed);
+        feeder.set(ControlMode.PercentOutput, -speed);
     }
 
     public void stopLauncher() {

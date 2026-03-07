@@ -11,7 +11,6 @@ public class RunFeed extends Command {
     public RunFeed(Shooter shooter, double speed) {
         this.shooter = shooter;
         this.speed = speed;
-        addRequirements(shooter);
     }
 
     @Override
