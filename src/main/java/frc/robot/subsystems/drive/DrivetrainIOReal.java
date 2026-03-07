@@ -19,6 +19,10 @@ public class DrivetrainIOReal implements DrivetrainIO{
         frontRight = new SparkMax(fr, MotorType.kBrushless);
         backRight = new SparkMax(br, MotorType.kBrushless);
 
+        SparkMaxConfig frontRightConfig = new SparkMaxConfig();
+        frontRightConfig.inverted(true);
+        frontRight.configure(frontRightConfig, ResetMode.kResetSafeParameters, PersistMode.kNoPersistParameters);
+
         SparkMaxConfig backLeftConfig = new SparkMaxConfig();
         backLeftConfig.follow(frontLeft);
         backLeft.configure(backLeftConfig, ResetMode.kResetSafeParameters, PersistMode.kNoPersistParameters);

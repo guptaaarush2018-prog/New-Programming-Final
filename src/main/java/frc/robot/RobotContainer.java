@@ -46,8 +46,8 @@ public class RobotContainer {
   private void configureBindings() {
     drive.setDefaultCommand(
       drive.arcadeDrive(
-        () -> -controller.getRightX(),
-        () -> controller.getLeftY()
+        () -> -controller.getLeftY(),
+        () -> controller.getRightX()
       )
     );
 
